@@ -625,4 +625,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-622.js","t":"The Price Switch","d":"One price tag changed while the lights blinked. Spot it before the checkout beeps.","c":"brain"},
   {"f":"assets/games/gig-623.js","t":"Scan the Parcels","d":"Eight parcels ride the belt. Fire the scanner as each one passes under the red light — a scan too early is a scan wasted.","c":"aim"},
   {"f":"assets/games/gig-624.js","t":"Guide the Ladybug","d":"Steer the ladybug across the leaf. Sip every dewdrop, dodge the spiders, and don't dawdle.","c":"move"},
+  {"f":"assets/games/gig-625.js","t":"Pump the Swing","d":"Tap at the top of each swing to pump higher. Mistimed pumps steal your height.","c":"timing"},
 ];
