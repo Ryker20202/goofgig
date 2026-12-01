@@ -1,9 +1,9 @@
-// GoofGig #625 — Pump the Swing
+// GoofGig #625 — Swing for the Sky
 // A tiny everyday gig: Tap at the top of each swing to pump higher. Mistimed pumps steal your height.
 registerGame({
   n: 625,
-  title: "Pump the Swing",
-  desc: "Tap at the top of each swing to pump higher. Mistimed pumps steal your height.",
+  title: "Swing for the Sky",
+  desc: "Time your taps at the top of the arc — eight good pumps and you touch the sky. A mistimed pump steals your height.",
   hint: "Tap when the swing reaches the <b>top of its arc</b>. Eight good pumps and you touch the sky.",
   grades: [
     ["Sky Toucher", "You pumped past the clouds. The birds are filing complaints."],
@@ -33,7 +33,7 @@ registerGame({
     g.beginPath(); g.arc(150, 34, 7, 0, 7); g.fill();
     // ground
     g.fillStyle = "#86efac"; g.fillRect(0, 86, 300, 6);
-    txt(g, "PUMP THE SWING", 150, 86, 10, "#1e3a8a");
+    txt(g, "SWING FOR THE SKY", 150, 86, 10, "#1e3a8a");
   },
   create: function (api) {
     var LIMIT = 20, NEED = 8;
