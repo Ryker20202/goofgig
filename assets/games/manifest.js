@@ -626,4 +626,6 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-623.js","t":"Scan the Parcels","d":"Eight parcels ride the belt. Fire the scanner as each one passes under the red light — a scan too early is a scan wasted.","c":"aim"},
   {"f":"assets/games/gig-624.js","t":"Guide the Ladybug","d":"Steer the ladybug across the leaf. Sip every dewdrop, dodge the spiders, and don't dawdle.","c":"move"},
   {"f":"assets/games/gig-625.js","t":"Swing for the Sky","d":"Time your taps at the top of the arc — eight good pumps and you touch the sky. A mistimed pump steals your height.","c":"timing"},
+
+  {"f":"assets/games/gig-626.js","t":"Fold the Fitted Sheet","d":"Four elastic corners, one very smug sheet. Drag each corner onto its dotted spot before the buzzer.","c":"drag"},
 ];
