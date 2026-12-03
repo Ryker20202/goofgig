@@ -1,8 +1,8 @@
-// GoofGig #627 — The Shopping List
+// GoofGig #627 — Remember the List
 // A tiny everyday gig: Memorize the list in 5 seconds, then grab every item off the shelves. No second chances.
 registerGame({
   n: 627,
-  title: "The Shopping List",
+  title: "Remember the List",
   desc: "Memorize the list in 5 seconds, then grab every item off the shelves. No second chances.",
   hint: "Memorize the <b>5-item list</b> in 5 seconds, then tap those items on the shelves. Wrong grabs cost points!",
   grades: [
@@ -176,7 +176,7 @@ registerGame({
           txt(g, "MEMORIZE THE LIST!", 360, 78, 22, dark ? "#fde68a" : "#92400e");
           g.fillStyle = dark ? "#f8fafc" : "#ffffff"; rr(g, 220, 96, 280, 260, 10); g.fill();
           g.strokeStyle = dark ? "#64748b" : "#94a3b8"; g.lineWidth = 2; g.stroke();
-          txt(g, "SHOPPING LIST", 360, 122, 17, dark ? "#0f172a" : "#1e293b");
+          txt(g, "REMEMBER THE LIST", 360, 122, 17, dark ? "#0f172a" : "#1e293b");
           g.strokeStyle = "#f59e0b"; g.lineWidth = 2;
           g.beginPath(); g.moveTo(240, 138); g.lineTo(480, 138); g.stroke();
           for (var li = 0; li < targets.length; li++) {
