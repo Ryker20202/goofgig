@@ -628,4 +628,5 @@ window.GOOFGIG_MANIFEST = [
   {"f":"assets/games/gig-625.js","t":"Swing for the Sky","d":"Time your taps at the top of the arc — eight good pumps and you touch the sky. A mistimed pump steals your height.","c":"timing"},
 
   {"f":"assets/games/gig-626.js","t":"Fold the Fitted Sheet","d":"Four elastic corners, one very smug sheet. Drag each corner onto its dotted spot before the buzzer.","c":"drag"},
+  {"f":"assets/games/gig-627.js","t":"The Shopping List","d":"Memorize the list in 5 seconds, then grab every item off the shelves. No second chances.","c":"brain"},
 ];
