@@ -230,9 +230,9 @@ registerGame({
           g.fillStyle = dark ? "#f1f5f9" : "#ffffff"; rr(g, -CARD_W / 2, -CARD_H / 2, CARD_W, CARD_H, 16); g.fill();
           g.strokeStyle = card.dir < 0 ? "#dc2626" : "#16a34a"; g.lineWidth = 3; g.stroke();
           drawIcon(g, card.kind, -CARD_W / 2 + 52, 0, 64);
-          txt(g, k.from, -CARD_W / 2 + 96, -28, 20, dark ? "#0f172a" : "#1e293b");
-          txt(g, k.msg, -CARD_W / 2 + 96, 6, 16, dark ? "#334155" : "#475569");
-          txt(g, "now", -CARD_W / 2 + 96, 34, 13, dark ? "#64748b" : "#94a3b8");
+          txt(g, k.from, 10, -28, 20, dark ? "#0f172a" : "#1e293b");
+          txt(g, k.msg, 10, 6, 16, dark ? "#334155" : "#475569");
+          txt(g, "now", 10, 34, 13, dark ? "#64748b" : "#94a3b8");
           // arrow badge
           var ac = card.dir < 0 ? "#dc2626" : "#16a34a";
           g.fillStyle = ac; g.beginPath(); g.arc(CARD_W / 2 - 52, -8, 34, 0, 7); g.fill();
@@ -250,7 +250,7 @@ registerGame({
         if (!done && nextKind >= 0) {
           var nk = KINDS[nextKind];
           g.fillStyle = dark ? "#1e293b" : "#ffffff"; rr(g, 250, 402, 220, 26, 8); g.fill();
-          txt(g, "Next: " + nk.from + " • " + nk.app, 360, 416, 13, dark ? "#cbd5e1" : "#475569");
+          txt(g, "Next: " + nk.from + (nk.from === nk.app ? "" : " • " + nk.app), 360, 416, 13, dark ? "#cbd5e1" : "#475569");
         }
         if (done) {
           txt(g, correct + " cleared right, " + wrong + " wrong, " + missed + " missed.", 360, 412, 17, dark ? "#fde68a" : "#92400e");
