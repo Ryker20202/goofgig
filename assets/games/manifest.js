@@ -629,4 +629,5 @@ window.GOOFGIG_MANIFEST = [
 
   {"f":"assets/games/gig-626.js","t":"Fold the Fitted Sheet","d":"Four elastic corners, one very smug sheet. Drag each corner onto its dotted spot before the buzzer.","c":"drag"},
   {"f":"assets/games/gig-627.js","t":"Remember the List","d":"Memorize the list in 5 seconds, then grab every item off the shelves. No second chances.","c":"brain"},
+  {"f":"assets/games/gig-628.js","t":"Swipe the Notifications","d":"Alerts keep piling up. Swipe each one the way its arrow points — left to dismiss, right to keep. Don't let them stack up!","c":"drag"},
 ];
